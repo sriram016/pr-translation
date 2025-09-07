@@ -21,6 +21,9 @@
 body{
     overflow-x: hidden;
 }
+html{
+    overflow-x: hidden;
+}
 .pt-10{
     padding-top: 10px;
 }
